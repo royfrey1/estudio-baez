@@ -1,6 +1,9 @@
 # Dependencias
 node_modules/
 
+# Scripts locales
+npm.ps1
+
 # Build
 dist/
 
